@@ -1,0 +1,70 @@
+:root {
+  --bg-primary: #fafafa;
+  --fg-secondary: hsla(0, 0%, 10%, 0.4);
+  --fg-side-bar: hsla(0, 0%, 10%, 0.7);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: inter, system-ui, "Segoe UI";
+}
+.pokedex {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: flex-start;
+}
+.side-panel {
+  background-color: var(--bg-primary);
+  min-width: 18em;
+  height: 100%;
+  overflow-y: scroll;
+  box-shadow: 0 0 5px var(--fg-secondary);
+}
+
+.title {
+  text-align: center;
+  padding-block: 1em;
+}
+nav > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  padding-inline: 0.4em;
+}
+.btn {
+  transition: 200ms;
+  text-decoration: none;
+  color: var(--fg-primary);
+  display: block;
+  font-size: 18px;
+  padding: 0.4em 0.8em;
+  border: 1px solid var(--fg-secondary);
+  border: 1px solid var(--fg-secondary);
+  border-radius: 0.3em;
+  font-weight: 500;
+  box-shadow: 0 0 2px var(--fg-secondary);
+}
+
+.btn[class*="type"]:hover {
+  color: black;
+  background-color: white;
+}
+.btn:hover {
+  font-weight: 600;
+  box-shadow: 0 0 2px var(--fg-primary);
+  letter-spacing: 0.03em;
+}
+.cards {
+  padding: 1em;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: scroll;
+}
